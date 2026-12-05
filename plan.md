@@ -45,17 +45,20 @@ boundary instead of upgrading the claim.
 ## 3. Design system
 
 ```css
---bg:        #181316;
---surface:   #211a1e;
---surface-2: #2a2125;
+--bg:        #181316;              /* the only base surface colour */
+--glass:     rgba(255, 255, 255, .04);
+--glass-strong: rgba(255, 255, 255, .08);
+--glass-line:   rgba(255, 255, 255, .13);
 --text:      #f4f0ef;
 --muted:     #b0a4a5;
---lime:      #b8f34b;
+--lime:      #b7f34c;
+--lime-tint: rgba(183, 243, 76, .07);
+--lime-tint-strong: rgba(183, 243, 76, .18);
 --cyan:      #56d9d0;
---line:      #3b2f34;
+--line:      rgba(255, 255, 255, .13);
 --paper:     #e7eee9;
 --ink:       #07111f;
---shadow:    #0f0b0d;
+--shadow:    rgba(0, 0, 0, .55);
 ```
 
 - Type: **Manrope** for body and headings; **DM Mono** for labels, dates, tags, metrics.
