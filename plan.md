@@ -4,7 +4,7 @@
 **Location:** Dhaka, BD  
 **Live target:** https://arnob-54.github.io/My-Portfolio/ (project site)  
 **Status:** v1 built — static site in this directory  
-**Last updated:** 5 December 2026  
+**Last updated:** 6 December 2026  
 **Verified:** headless Chrome at 1440×1000 and 390×844; axe-core 4.10.2 reports
 0 violations on the home page, the open mobile menu, and the 404 page.
 
