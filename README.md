@@ -1,4 +1,4 @@
-[**Live portfolio →**](https://arnob-54.github.io/)
+[**Live portfolio →**](https://arnob-54.github.io/My-Portfolio/)
 
 # Aminul Islam — Portfolio
 
@@ -52,22 +52,22 @@ No dependencies, build step, or package manager are required.
 - **Navigation / reveal behaviour:** edit `script.js`.
 - **Content rules and future tasks:** read and update `plan.md`.
 
-The site uses relative paths, so it works from a local server and from a GitHub Pages domain
-root. If it is ever moved to a project path such as `/portfolio`, update the absolute URLs in
-`index.html`, `robots.txt`, and `sitemap.xml`.
+The site uses relative paths, so it works from a local server and from the GitHub Pages
+project path `/My-Portfolio/`. The absolute canonical, Open Graph, `robots.txt`, and
+`sitemap.xml` URLs all point to that path.
 
 ---
 
-## Deploy to the user site
+## Deploy to GitHub Pages
 
-1. Create a public GitHub repository named **`arnob-54.github.io`**.
+1. Create a public GitHub repository named **`My-Portfolio`**.
 2. Put the contents of this directory at the repository root.
 3. Commit and push to `main`.
 4. Open **Settings → Pages** and set:
    - **Source:** Deploy from a branch
    - **Branch:** `main`
    - **Folder:** `/ (root)`
-5. GitHub publishes the site at **https://arnob-54.github.io/**.
+5. GitHub publishes the site at **https://arnob-54.github.io/My-Portfolio/**.
 
 Every push to `main` updates the live site.
 

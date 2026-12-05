@@ -2,7 +2,7 @@
 
 **Owner:** Aminul Islam  
 **Location:** Dhaka, BD  
-**Live target:** https://arnob-54.github.io/ (user site)  
+**Live target:** https://arnob-54.github.io/My-Portfolio/ (project site)  
 **Status:** v1 built — static site in this directory  
 **Last updated:** 5 December 2026  
 **Verified:** headless Chrome at 1440×1000 and 390×844; axe-core 4.10.2 reports
@@ -34,7 +34,7 @@ boundary instead of upgrading the claim.
 | Location | Dhaka, BD |
 | Visual direction | Reference layout, type, spacing, and interaction; base `#181316` instead of navy |
 | Stack | HTML + CSS + vanilla JS, no build step |
-| Deployment | `arnob-54.github.io` user site, branch deployment |
+| Deployment | `My-Portfolio` GitHub Pages project site, branch deployment |
 | Flagship | Dhaka Air Intelligence |
 | Selected work | Genomics Suite, Pipeline I, Pipeline II, GC-skew pipeline |
 | CV | Pending — add later |
@@ -208,18 +208,17 @@ Manual checks still useful after future edits:
 
 ---
 
-## 9. Deployment — user site
+## 9. Deployment — GitHub Pages project site
 
-1. Create a public repository named **`arnob-54.github.io`** on GitHub.
+1. Create a public repository named **`My-Portfolio`** on GitHub.
 2. Copy the contents of this folder to the repository root.
 3. Push to `main`.
 4. In **Settings → Pages**, set the source to **Deploy from a branch**, branch `main`,
    folder `/ (root)`.
-5. The site publishes at **https://arnob-54.github.io/**.
+5. The site publishes at **https://arnob-54.github.io/My-Portfolio/**.
 
-Because the site is deployed at the domain root, the current absolute canonical and OG URLs
-are correct. If it ever moves to a project repository (for example `/portfolio`), update the
-canonical, `og:url`, `og:image`, `twitter:image`, `robots.txt`, and `sitemap.xml`.
+The canonical, `og:url`, `og:image`, `twitter:image`, `robots.txt`, and `sitemap.xml` all use
+the `/My-Portfolio/` base path. If the repository is renamed again, update those URLs.
 
 ---
 
