@@ -86,7 +86,7 @@ boundary instead of upgrading the claim.
 7. **Contact** — email, GitHub, GitLab, LinkedIn.
 8. **Footer** — copyright and back-to-top.
 
-Navigation: About · Case study · Projects · Method · Education · Contact · Connect.
+Navigation: About · Case study · Projects · Method · Education · Contact (CTA pill).
 
 ---
 
