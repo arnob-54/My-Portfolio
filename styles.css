@@ -491,7 +491,7 @@ section[id] { scroll-margin-top: 85px; }
   align-self: start;
   margin: 0;
   border: 1px solid #21334a;
-  background: var(--ink);
+  background: var(--bg);
 }
 
 .case-visual img {
