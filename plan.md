@@ -46,9 +46,9 @@ boundary instead of upgrading the claim.
 
 ```css
 --bg:        #181316;              /* the only base surface colour */
---glass:     rgba(255, 255, 255, .04);
---glass-strong: rgba(255, 255, 255, .08);
---glass-line:   rgba(255, 255, 255, .13);
+--glass:     rgba(24, 19, 22, .55);   /* same colour, translucent */
+--glass-strong: rgba(24, 19, 22, .35);
+--glass-line:   rgba(255, 255, 255, .14);
 --text:      #f4f0ef;
 --muted:     #b0a4a5;
 --lime:      #b7f34c;
