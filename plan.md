@@ -83,7 +83,7 @@ boundary instead of upgrading the claim.
    and repository stated separately.
 5. **Method** — “When the label was wrong.” The audit habit, provenance forensics,
    cross-engine verification, verdict chart, three working rules.
-6. **Education & practice** — BSc. in Computer Science at BRAC University plus independent
+6. **Education & practice** — Computer Science at BRAC University plus independent
    analytics, bioinformatics/audit, and graphic design entries.
 7. **Contact** — email, GitHub, GitLab, LinkedIn.
 8. **Footer** — copyright and back-to-top.
@@ -157,7 +157,7 @@ Sources: the four project READMEs and committed reports.
 
 ### Education
 
-- BSc. in Computer Science, BRAC University, since 2022, ongoing
+- Computer Science, BRAC University, since 2022, ongoing
 - Independent data analytics, 2026
 - Bioinformatics suite / audit, 2025–2026
 - Graphic design, ongoing
