@@ -4,7 +4,7 @@
 **Location:** Dhaka, BD  
 **Live target:** https://arnob-54.github.io/My-Portfolio/ (project site)  
 **Status:** v1 built — static site in this directory  
-**Last updated:** 6 December 2026  
+**Last updated:** 9 December 2026  
 **Verified:** headless Chrome at 1440×1000 and 390×844; axe-core 4.10.2 reports
 0 violations on the home page, the open mobile menu, and the 404 page.
 
@@ -35,8 +35,8 @@ boundary instead of upgrading the claim.
 | Visual direction | Reference layout, type, spacing, and interaction; base `#181316` instead of navy |
 | Stack | HTML + CSS + vanilla JS, no build step |
 | Deployment | `My-Portfolio` GitHub Pages project site, branch deployment |
-| Flagship | Dhaka Air Intelligence |
-| Selected work | Genomics Suite, Pipeline I, Pipeline II, GC-skew pipeline |
+| Flagship | Marketplace Metrics (commerce), Dhaka Air Intelligence (environment) |
+| Selected work | Genomics Suite, Pipeline I & II (grouped, differences stated), GC-skew pipeline |
 | CV | Pending — add later |
 | Graphic design work | Pending — add later |
 
@@ -76,21 +76,40 @@ boundary instead of upgrading the claim.
 1. **Hero** — name, role line, “I turn public data into answers you can trace.”,
    CTAs, current-focus panel.
 2. **About** — positioning, four skill groups, delivery pattern.
-3. **Flagship case study** — Dhaka Air Intelligence; problem, build, four proof metrics,
-   stack, live dashboard and repository links.
-4. **Selected work** — four projects with context labels, honest descriptions, tags, links.
+3. **Case studies** — Marketplace Metrics first, then Dhaka Air Intelligence; each with
+   problem, build, four proof metrics, stack, live dashboard and repository links.
+4. **Selected work** — three cards with context labels, honest descriptions, tags, links.
+   Pipeline I and II share one card, with each volume's timeline, frameworks, dashboard,
+   and repository stated separately.
 5. **Method** — “When the label was wrong.” The audit habit, provenance forensics,
-   verification verdict chart, three working rules.
-6. **Education & practice** — BSc at BRAC University plus independent analytics,
-   bioinformatics/audit, and graphic design entries.
+   cross-engine verification, verdict chart, three working rules.
+6. **Education & practice** — BSc. in Computer Science at BRAC University plus independent
+   analytics, bioinformatics/audit, and graphic design entries.
 7. **Contact** — email, GitHub, GitLab, LinkedIn.
 8. **Footer** — copyright and back-to-top.
 
-Navigation: About · Case study · Projects · Method · Education · Contact (CTA pill).
+Navigation: About · Case studies · Projects · Method · Education · Contact (CTA pill).
 
 ---
 
 ## 5. Content inventory and evidence
+
+### Flagship — Marketplace Metrics
+
+- 99,441 orders / 112,650 order lines (Sep 2016 – Oct 2018)
+- R$ 15,419,773.75 delivered GMV; 96,478 delivered orders; AOV R$ 159.83
+- 91.89% on-time delivery; parcels land 11.2 days early on average
+- 4.09★ average review; late deliveries score 2.57★ vs 4.29★
+- 3.00% repeat rate; top seller decile = 66.3% of revenue (Gini 0.78)
+- MySQL star schema: 3 fact tables, 4 dimensions; 20 documented queries
+- 16-item quirk registry; 18/18 SQL-to-pandas checks match
+- Python, MySQL, SQL, pandas, Excel, Power BI, Tableau, GitHub Pages
+- Live: https://arnob-54.github.io/Marketplace-Metrics/
+- Repo: https://github.com/arnob-54/Marketplace-Metrics
+- Memo: https://github.com/arnob-54/Marketplace-Metrics/blob/main/docs/MEMO.md
+
+Source: `Marketplace_Metrics/README.md`, `docs/MEMO.md`,
+`docs/VERIFICATION_LEDGER.md`.
 
 ### Flagship — Dhaka Air Intelligence
 
@@ -110,11 +129,15 @@ Source: `Dhaka-Air-Quality-Intelligence/README.md`.
 
 1. **Genomics Data Analytics Suite** — 11 tables, 4 views, 9 documented queries,
    four cross-study analyses, five reports, live dashboard. December 2026.
-2. **Genomics Data Analytics Pipeline** — four analyses, 25-row verification audit,
-   966 differentially expressed genes, MRSA assembly (116 contigs, N50 58 kb). November 2026.
-3. **Genomics Data Analytics Pipeline II** — four analyses, 34-row verification audit,
-   ENA provenance findings. December 2026.
-4. **GC-skew Profiling Pipeline** — E. coli K-12 MG1655, 10 kb windows / 2 kb steps,
+2. **Genomics Data Analytics Pipeline I & II** — one card, two volumes.
+   - Volume I, November 2026: MRSA assembly + annotation, *Drosophila* pasilla
+     differential expression, *P. aeruginosa* mapping-QC audit; 25-row verification
+     audit; Galaxy, DESeq2, QUAST, Bakta, Python.
+   - Volume II, December 2026: *Brucella abortus* assembly with Velvet + SPAdes,
+     comparative annotation, prokaryote RNA-seq mapping; 34-row audit with ENA
+     re-queries; Galaxy, Velvet/SPAdes, Bakta, featureCounts, Python.
+   - Each volume keeps its own live dashboard and repository link.
+3. **GC-skew Profiling Pipeline** — E. coli K-12 MG1655, 10 kb windows / 2 kb steps,
    three diagnostic plots, config-driven CLI.
 
 Sources: the four project READMEs and committed reports.
@@ -125,14 +148,16 @@ Sources: the four project READMEs and committed reports.
 - 36 exact matches, 8 hard failures
 - Provenance findings: two *P. aeruginosa* datasets were human DNA and butterflyfish RNA;
   two *S. pyogenes* datasets were an insect metagenome and human RNA
-- Verification ledger is generated, not hand-edited
+- Commerce cross-check: every published number computed in SQL and re-derived in pandas;
+  18/18 checks match, with two build-time discrepancies documented as fixes
+- Verification ledgers are generated, not hand-edited
 - Source: `Genomics_Data_Analytics_Suite/README.md`,
   `analysis/04-unified-audit/figures/fig1_verdict_mix.png`,
-  Pipeline I and II READMEs
+  Pipeline I and II READMEs, `Marketplace_Metrics/docs/VERIFICATION_LEDGER.md`
 
 ### Education
 
-- BSc., BRAC University, since 2022, ongoing
+- BSc. in Computer Science, BRAC University, since 2022, ongoing
 - Independent data analytics, 2026
 - Bioinformatics suite / audit, 2025–2026
 - Graphic design, ongoing
@@ -156,6 +181,7 @@ Portfolio/
     ├── favicon.svg
     ├── og-card.png         # 1200 × 630 social card
     └── img/
+        ├── marketplace-metrics.webp
         ├── dhaka-air-seasons.webp
         └── audit-verdicts.webp
 ```

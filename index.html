@@ -66,7 +66,7 @@
       <a class="brand" href="#home" aria-label="Aminul Islam, home">Aminul<span>.</span></a>
       <div class="nav-links" id="primary-navigation">
         <a href="#about">About</a>
-        <a href="#case-study">Case study</a>
+        <a href="#case-study">Case studies</a>
         <a href="#projects">Projects</a>
         <a href="#method">Method</a>
         <a href="#education">Education</a>
@@ -113,7 +113,7 @@
 
         <div class="skill-groups" aria-label="Technical toolkit">
           <div><strong>Data analysis</strong><p>Python · pandas · SQL · statistics</p></div>
-          <div><strong>Modelling &amp; BI</strong><p>SQLite · star schema · Power BI · Excel</p></div>
+          <div><strong>Modelling &amp; BI</strong><p>SQLite · MySQL · star schema · Power BI · Excel</p></div>
           <div><strong>Bioinformatics</strong><p>Galaxy · Biopython · assembly · RNA-seq</p></div>
           <div><strong>Design &amp; delivery</strong><p>Data visualization · typography · Git · documentation</p></div>
         </div>
@@ -130,37 +130,74 @@
       <div class="container">
         <div class="section-heading">
           <div>
-            <p class="section-label">02 / Flagship case study</p>
-            <h2>Dhaka Air Intelligence</h2>
+            <p class="section-label">02 / Case studies</p>
+            <h2>Two datasets, one standard.</h2>
           </div>
-          <p class="case-kicker">Nine years of reference-grade air quality, reduced to questions a city can act on.</p>
+          <p class="case-kicker">Commerce and environment: the same audit-first method, pointed at revenue and at air.</p>
         </div>
 
-        <div class="case-grid">
-          <figure class="case-visual">
-            <img src="assets/img/dhaka-air-seasons.webp" alt="Dhaka Air Intelligence seasonal view: a monthly PM2.5 heatmap across nine years and the average hourly rhythm inside a day." width="1440" height="900" loading="lazy" decoding="async">
-            <figcaption>The dry season averaged 158.5 µg/m³ in 2024 against 39.8 in the monsoon — a 4.0× swing that repeats every year. Source: US Embassy reference monitors via OpenAQ.</figcaption>
-          </figure>
+        <article class="case-study" aria-labelledby="case-marketplace">
+          <p class="case-tag">Flagship · Commerce · December 2026</p>
+          <h3 id="case-marketplace">Marketplace Metrics — Orders: 100k, Decisions: 3</h3>
 
-          <div class="case-copy">
-            <p class="case-problem"><span>THE PROBLEM</span>Dhaka's air is discussed constantly, but rarely with a number that survives scrutiny. The city needed a long-run view that separated the peak from the pattern.</p>
-            <p><strong>What I built</strong>An end-to-end analytics system: 390,733 quality-gated monitor-hours from seven US Embassy reference monitors, cleaned in Python, modelled as a star schema in SQLite, answered with 13 documented SQL queries, and delivered as a live dashboard, Power BI blueprint, and Excel workbook.</p>
+          <div class="case-grid">
+            <figure class="case-visual">
+              <img src="assets/img/marketplace-metrics.webp" alt="Marketplace Metrics live case file: the title Orders: 100k, Decisions: 3, a summary of the analysis, and six headline metrics including R$ 15.4M delivered GMV, 96,478 delivered orders, and 91.9% on-time delivery." width="1440" height="1000" loading="lazy" decoding="async">
+              <figcaption>The live case file: six audited headline numbers, each carrying a trace ID back to a named query in the Q01–Q20 library. Source: Olist Brazilian E-commerce, CC BY-NC-SA 4.0.</figcaption>
+            </figure>
 
-            <div class="proof-grid">
-              <div><strong>390,733</strong><span>Quality-gated monitor-hours</span></div>
-              <div><strong>19.7×</strong><span>2024 mean vs WHO guideline</span></div>
-              <div><strong>349 / 351</strong><span>Days above the 24-hour limit</span></div>
-              <div><strong>135</strong><span>Consecutive unhealthy days</span></div>
-            </div>
+            <div class="case-copy">
+              <p class="case-problem"><span>THE PROBLEM</span>Most analysis stops at a dashboard. The marketplace needed the next step: which of 100k orders, thousands of sellers, and one thin delivery spine should change first — and what evidence would survive a review.</p>
+              <p><strong>What I built</strong>An end-to-end commerce case file: 99,441 orders and 112,650 order lines audited through a 16-item quirk registry, loaded into a MySQL star schema (3 fact tables, 4 dimensions), answered with a 20-query business library, and closed with a three-decision memo. An Excel audit workbook, Power BI build spec, Tableau spec, and a self-auditing live page complete the delivery.</p>
 
-            <p class="stack-line">Python · SQLite · SQL · Power BI · Excel · GitHub Pages</p>
+              <div class="proof-grid">
+                <div><strong>R$ 15.4M</strong><span>Delivered GMV · 96,478 orders</span></div>
+                <div><strong>91.9%</strong><span>On-time, 11.2 days early on average</span></div>
+                <div><strong>3.00%</strong><span>Repeat-customer rate</span></div>
+                <div><strong>66.3%</strong><span>Revenue from the top seller decile · Gini 0.78</span></div>
+              </div>
 
-            <div class="case-links">
-              <a class="text-link" href="https://arnob-54.github.io/Dhaka-Air-Quality-Intelligence/" target="_blank" rel="noopener noreferrer">Open live dashboard <span aria-hidden="true">↗</span></a>
-              <a class="text-link" href="https://github.com/arnob-54/Dhaka-Air-Quality-Intelligence" target="_blank" rel="noopener noreferrer">Inspect repository <span aria-hidden="true">↗</span></a>
+              <p class="stack-line">MySQL · SQL · Python · pandas · Excel · Power BI · Tableau · GitHub Pages</p>
+
+              <div class="case-links">
+                <a class="text-link" href="https://arnob-54.github.io/Marketplace-Metrics/" target="_blank" rel="noopener noreferrer">Open live case file <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://github.com/arnob-54/Marketplace-Metrics" target="_blank" rel="noopener noreferrer">Inspect repository <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://github.com/arnob-54/Marketplace-Metrics/blob/main/docs/MEMO.md" target="_blank" rel="noopener noreferrer">Read the three decisions <span aria-hidden="true">↗</span></a>
+              </div>
             </div>
           </div>
-        </div>
+        </article>
+
+        <article class="case-study" aria-labelledby="case-dhaka">
+          <p class="case-tag">Flagship · Environment · December 2026</p>
+          <h3 id="case-dhaka">Dhaka Air Intelligence</h3>
+
+          <div class="case-grid">
+            <figure class="case-visual">
+              <img src="assets/img/dhaka-air-seasons.webp" alt="Dhaka Air Intelligence seasonal view: a monthly PM2.5 heatmap across nine years and the average hourly rhythm inside a day." width="1440" height="900" loading="lazy" decoding="async">
+              <figcaption>The dry season averaged 158.5 µg/m³ in 2024 against 39.8 in the monsoon — a 4.0× swing that repeats every year. Source: US Embassy reference monitors via OpenAQ.</figcaption>
+            </figure>
+
+            <div class="case-copy">
+              <p class="case-problem"><span>THE PROBLEM</span>Dhaka's air is discussed constantly, but rarely with a number that survives scrutiny. The city needed a long-run view that separated the peak from the pattern.</p>
+              <p><strong>What I built</strong>An end-to-end analytics system: 390,733 quality-gated monitor-hours from seven US Embassy reference monitors, cleaned in Python, modelled as a star schema in SQLite, answered with 13 documented SQL queries, and delivered as a live dashboard, Power BI blueprint, and Excel workbook.</p>
+
+              <div class="proof-grid">
+                <div><strong>390,733</strong><span>Quality-gated monitor-hours</span></div>
+                <div><strong>19.7×</strong><span>2024 mean vs WHO guideline</span></div>
+                <div><strong>349 / 351</strong><span>Days above the 24-hour limit</span></div>
+                <div><strong>135</strong><span>Consecutive unhealthy days</span></div>
+              </div>
+
+              <p class="stack-line">Python · SQLite · SQL · Power BI · Excel · GitHub Pages</p>
+
+              <div class="case-links">
+                <a class="text-link" href="https://arnob-54.github.io/Dhaka-Air-Quality-Intelligence/" target="_blank" rel="noopener noreferrer">Open live dashboard <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="https://github.com/arnob-54/Dhaka-Air-Quality-Intelligence" target="_blank" rel="noopener noreferrer">Inspect repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -193,37 +230,46 @@
         <article class="project-card">
           <div class="project-index">02</div>
           <div>
-            <p class="project-type">Bioinformatics pipeline · November 2026</p>
-            <h3>Genomics Data Analytics Pipeline</h3>
-            <p>Four end-to-end analyses — de novo assembly, comparative annotation, differential expression, and mapping-QC — backed by Galaxy artifacts, formal reports, and a 25-row verification audit.</p>
-            <ul>
-              <li>Galaxy</li>
-              <li>DESeq2</li>
-              <li>Python</li>
-              <li class="tag-link"><a href="https://genomics-data-analytics-pipeline-2fe75c.gitlab.io" target="_blank" rel="noopener noreferrer">Live dashboard ↗</a></li>
-            </ul>
+            <p class="project-type">Two-volume reanalysis · November–December 2026</p>
+            <h3>Genomics Data Analytics Pipeline I &amp; II</h3>
+            <p>Two companion Galaxy volumes that share one method standard and one audit habit. Each carries four end-to-end analyses, formal reports, and its own verification ledger — but they were built a month apart, on different organisms and readouts.</p>
+
+            <div class="volumes">
+              <div>
+                <p class="volume-title">Volume I · November 2026</p>
+                <p class="volume-copy">MRSA de novo assembly and annotation, <em>Drosophila</em> pasilla differential expression, and the mapping-QC audit that exposed two mislabelled <em>P. aeruginosa</em> datasets. 25-row verification audit.</p>
+                <ul>
+                  <li>Galaxy</li>
+                  <li>DESeq2</li>
+                  <li>QUAST · Bakta</li>
+                  <li>Python</li>
+                </ul>
+                <p class="volume-links">
+                  <a href="https://genomics-data-analytics-pipeline-2fe75c.gitlab.io" target="_blank" rel="noopener noreferrer">Live dashboard ↗</a>
+                  <a href="https://gitlab.com/bioinformatics-suite/genomics-data-analytics-pipeline" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+                </p>
+              </div>
+              <div>
+                <p class="volume-title">Volume II · December 2026</p>
+                <p class="volume-copy"><em>Brucella abortus</em> assembly with two assemblers, comparative annotation, prokaryote RNA-seq mapping and counting, and a second provenance audit (insect metagenome + human RNA). 34-row audit with live ENA re-queries.</p>
+                <ul>
+                  <li>Galaxy</li>
+                  <li>Velvet · SPAdes</li>
+                  <li>Bakta · featureCounts</li>
+                  <li>Python</li>
+                </ul>
+                <p class="volume-links">
+                  <a href="https://genomics-data-analytics-pipeline-ii-9e966b.gitlab.io" target="_blank" rel="noopener noreferrer">Live dashboard ↗</a>
+                  <a href="https://gitlab.com/bioinformatics-suite/genomics-data-analytics-pipeline-ii" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+                </p>
+              </div>
+            </div>
           </div>
-          <a href="https://gitlab.com/bioinformatics-suite/genomics-data-analytics-pipeline" target="_blank" rel="noopener noreferrer" aria-label="View Genomics Data Analytics Pipeline repository">↗</a>
+          <a href="https://gitlab.com/bioinformatics-suite/genomics-data-analytics-pipeline" target="_blank" rel="noopener noreferrer" aria-label="View Genomics Data Analytics Pipeline I repository">↗</a>
         </article>
 
         <article class="project-card">
           <div class="project-index">03</div>
-          <div>
-            <p class="project-type">Reanalysis &amp; provenance audit · December 2026</p>
-            <h3>Genomics Data Analytics Pipeline II</h3>
-            <p>Four analyses re-derived from surviving primary artifacts, with a 34-row audit. ENA metadata showed two datasets were not the organisms their labels claimed.</p>
-            <ul>
-              <li>Galaxy</li>
-              <li>Provenance</li>
-              <li>Audit</li>
-              <li class="tag-link"><a href="https://genomics-data-analytics-pipeline-ii-9e966b.gitlab.io" target="_blank" rel="noopener noreferrer">Live dashboard ↗</a></li>
-            </ul>
-          </div>
-          <a href="https://gitlab.com/bioinformatics-suite/genomics-data-analytics-pipeline-ii" target="_blank" rel="noopener noreferrer" aria-label="View Genomics Data Analytics Pipeline II repository">↗</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-index">04</div>
           <div>
             <p class="project-type">Python CLI · Reproducible analysis</p>
             <h3>GC-skew Profiling Pipeline</h3>
@@ -255,6 +301,7 @@
             <p class="project-type">The audit habit</p>
             <h3>59 published claims re-verified.</h3>
             <p>In the unified genomics suite, every headline number was checked against the primary artifact. The ledger records exact matches, version mismatches, off-by-one errors, and claims the archive refuted.</p>
+            <p>The commerce case applies the same rule to revenue: every published figure was computed in SQL and re-derived in pandas, with an 18/18 match recorded.</p>
             <div class="skills" aria-label="Audit sources">
               <span>QUAST</span><span>Bakta</span><span>ISEScan</span><span>DESeq2</span><span>flagstat</span>
             </div>
@@ -273,6 +320,13 @@
           <p class="proof-line"><strong>Proof:</strong> ENA archive metadata, checked before accepting an organism label.</p>
         </div>
 
+        <div class="method-feature">
+          <p class="project-type">Cross-engine verification</p>
+          <h3>Two engines, one truth.</h3>
+          <p>In the commerce case file, every published number was computed in SQL and re-derived independently in pandas. The ledger records 18/18 matching checks; two build-time discrepancies were caught and documented as fixes. Credit-card share initially looked like 75.6% in SQL against 78.5% in pandas until the SQL denominator was restricted to delivered orders; the repeat rate looked like 0% until the key switched from order-scoped <code>customer_id</code> to the person-scoped <code>customer_unique_id</code>.</p>
+          <p class="proof-line"><strong>Proof:</strong> the committed verification ledger and a 16-item quirk registry checked at ingest.</p>
+        </div>
+
         <figure class="method-figure">
           <img src="assets/img/audit-verdicts.webp" alt="Bar chart of verification verdicts across 59 published claims: 36 exact matches, 11 checks, 6 refuted, 2 unverifiable, 2 off-by-one, and 2 mismatches." width="1200" height="586" loading="lazy" decoding="async">
           <figcaption>Verification verdicts across 59 published claims in the unified genomics suite. Refuted and mismatched rows are findings, not failures.</figcaption>
@@ -282,7 +336,7 @@
           <article>
             <p class="project-type">01 / Re-derive</p>
             <h3>Rebuild the number</h3>
-            <p>Every headline figure is re-derived from QUAST, Bakta, ISEScan, DESeq2, and flagstat outputs. The ledger is generated, not hand-edited.</p>
+            <p>Every headline figure is re-derived from QUAST, Bakta, ISEScan, DESeq2, and flagstat outputs — and in the commerce case, recomputed in pandas against the SQL result. The ledger is generated, not hand-edited.</p>
             <p class="proof-line"><strong>Rule:</strong> no number survives because it appeared in an earlier draft.</p>
           </article>
           <article>
@@ -299,7 +353,7 @@
           </article>
         </div>
 
-        <p class="method-note"><strong>Evidence boundary:</strong> the audit covers the published claims in the unified suite and its source pipelines. Primary artifacts, generated figures, and the verification ledger are committed to the repositories.</p>
+        <p class="method-note"><strong>Evidence boundary:</strong> the audit covers the published claims in the unified suite and its source pipelines, plus the commerce case file's SQL-to-pandas checks. Primary artifacts, generated figures, and both verification ledgers are committed to the repositories.</p>
       </div>
     </section>
 
@@ -310,7 +364,7 @@
         <div class="timeline">
           <article>
             <p class="date">BRAC University · Since 2022 – Ongoing</p>
-            <h3>BSc.</h3>
+            <h3>BSc. in Computer Science</h3>
             <p>Undergraduate study in Dhaka, alongside independent data analytics and bioinformatics projects.</p>
           </article>
           <article>
