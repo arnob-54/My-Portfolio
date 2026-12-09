@@ -635,6 +635,8 @@ section[id] { scroll-margin-top: 85px; }
   background: linear-gradient(90deg, transparent, var(--glass), transparent);
 }
 
+.project-card:last-child { border-bottom: 0; }
+
 .project-index {
   font-family: "DM Mono", monospace;
   color: var(--lime);
