@@ -401,8 +401,11 @@ section[id] { scroll-margin-top: 85px; }
 .intro-grid {
   display: grid;
   grid-template-columns: .85fr 1.15fr;
-  gap: 6rem;
+  column-gap: 6rem;
+  row-gap: 2rem;
 }
+
+.about-heading h2 { margin-bottom: 0; }
 
 .about-copy .lead {
   margin-top: 3rem;
@@ -418,7 +421,7 @@ section[id] { scroll-margin-top: 85px; }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
-  margin-top: 2rem;
+  margin-top: 0;
   background: var(--line);
   border: 1px solid var(--line);
 }
@@ -443,7 +446,7 @@ section[id] { scroll-margin-top: 85px; }
 }
 
 .delivery-example {
-  margin-top: 1.5rem;
+  margin-top: 0;
   padding: 1.4rem;
   border: 1px solid var(--glass-line);
   border-left: 3px solid var(--lime);
@@ -525,6 +528,12 @@ section[id] { scroll-margin-top: 85px; }
   border: 1px solid #21334a;
   background: var(--bg);
 }
+
+.case-visual-col { align-self: start; }
+
+.case-visual-col .stack-line { margin: 1rem 0 0; }
+
+.case-visual-col .case-links { margin-top: 1rem; }
 
 .case-visual img {
   display: block;
